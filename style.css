@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.wrapper {
+  width: 95%;
+  max-width: 420px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  animation: fadeIn 0.5s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+h1,
+h2 {
+  margin-bottom: 15px;
+}
+.subtitle {
+  margin: 10px 0 20px;
+  color: #fddb3a;
+  font-size: 18px;
+}
+
+/* Кнопки */
+.btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.primary {
+  background: #00a8ff;
+  color: white;
+}
+.primary:hover {
+  background: #007acc;
+}
+
+.danger {
+  background: #e84118;
+  color: white;
+}
+.danger:hover {
+  background: #c23616;
+}
+
+/* Игровая зона */
+#gameArea {
+  margin: 20px 0;
+  width: 100%;
+  height: 350px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #f5d0c5, #ffb199);
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.25);
+}
+.square {
+  position: absolute;
+  background: linear-gradient(135deg, #ff4757, #ffa502);
+  border-radius: 8px;
+  transition: transform 0.15s ease;
+  animation: pop 0.25s ease;
+  cursor: pointer;
+}
+.square:hover {
+  transform: scale(1.2);
+}
+
+/* Анимации */
+@keyframes pop {
+  0% {
+    transform: scale(0.2);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
